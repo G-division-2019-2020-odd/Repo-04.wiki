@@ -57,6 +57,23 @@ The one item that most separates plastic wrap from other packaging materials is 
 |2      | L293D Motor driver     | Allow DC motors to run forward or backward | http://wiki.sunfounder.cc/index.php?title=L293D_Motor_Driver_Shield|
 |3      | Battery of 9/12 V      | Electrochemistry | https://en.m.wikipedia.org/wiki/Jump_wire |
 |4      | M3 and M4 nut and bolts | | |
-|5      | |  |  | 
+|5      | Jumper Wires |  |  | 
 |6      | Arduino IDE | C programming and coding | | 
+|7      | PVC pipes | | |
+|8      | Plastic Wrap | | |
+|9      | Foam board | | |
+|10     | 30/60 RPM DC Motor | Electro-Magnetic Induction |  |
+
+## Cost Estimation 
+## Table 2 cost of the components/materials used 
+| Sl No  | Components/Parts used | Retail Price (Rs) | Online Price(Rs) | 
+|--------|-----------------------|-------------------|------------------|
+|1	 | Arduino UNO R3	 | 500	             | 400   |
+|2	 | L293D Motor drive	 | 200	             | 150   |
+|3	 |60/30 Rpm DC Motors	 | 350    	     | 400   |
+|4	 |Jumper wires	         | 50	             | 50    |
+|5	 |Battery of 9/12V	 | 25 	             |       |
+|6	 |PVC pipes	         | 20	             |       |
+|7	 |Plastic Wrap        	 | 150	             |       |
+|8	 |Foam Board 	         | 100               |       |	
 
