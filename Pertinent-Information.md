@@ -5,3 +5,14 @@ Plastics are artificial polymers; that is, they consist of gigantic molecules fo
 Source: http://www.madehow.com/Volume-2/Plastic-Wrap.html#ixzz5ydePYAye
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/1.jpg)
+
+## Present Solution for the problem
+![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/2.jpg)
+![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/3.jpg)
+
+## DIY solution for the problem
+Using Arduino we can easily make a plastic wrapping machine at a low cost. By using 2 DC motors where we can use one motor to rotate the product and the other motor to rotate the plastic wrap.
+![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/4.jpg)
+![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/5.jpg)
+
+
