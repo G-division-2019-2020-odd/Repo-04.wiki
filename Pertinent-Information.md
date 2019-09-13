@@ -42,3 +42,5 @@ An added feature of plastic wrap is that it can be designed with colors, words, 
 Many foods that need to be preserved, either for transport or to extend shelf life, are preserved in plastic wrap. Food-grade plastic wrap is a regular choice for food production companies.
 ➢ **Convenience**
 The one item that most separates plastic wrap from other packaging materials is that is can be used for any size project. Small electrical wires are often plastic wrapped to prevent exposure to moisture. Game pieces, candies, and hardware can all be bunched and plastic wrapped. On the other end of the spectrum, plastic wrap kits are sold to weatherize boats and greenhouses. Freight on trailers and trains can be plastic wrapped for easier transport. Even entire buildings have been plastic wrapped to prevent chemical leaks or exposure from hazardous materials.
+
+## Table 1 Information Collected by various sources
