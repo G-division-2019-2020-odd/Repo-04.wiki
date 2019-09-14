@@ -7,10 +7,12 @@
 *Sumeet Koneri (742)
 **3. Client:** Vinay Talageri
 **4. Users:** Customers
-| **Sl.no** |**Question**          | **Answers**    | **Objective/Constraint/Function**   |
-|-----------|----------------------|----------------|-------------------------------------|
-|1          |What type of wrap do you want to use?|Plastic roll|Objective|
-|2|What should be the size of the machine?|2*2*2 feet|Constraint|
+| **Sl.no** |**Question**                             | **Answers**              | **Objective/Constraint/Function**   |
+|-----------|-----------------------------------------|--------------------------|-------------------------------------|
+|1          |What type of wrap do                     |                          |                                     |
+|           |     you want to use?                    |Plastic roll              |Objective                            |
+|2          |What should be the                       |                          |                                     |
+|           |size of the machine?                     |2*2*2 feet                |Constraint                           |
 |3|What should be the size of the wrap| 15 cm Width 150-meter long| Constraint|
 |4|What should be the cost of the machine?| Rs. 2500| Constraint|
 |5|How do you want the machine to be controlled? | Bluetooth | Function |
