@@ -1,4 +1,4 @@
-# case study
+## case study
 **1. Need statement:** plastic wrapping machine
 **2. Engineers:**
 
@@ -39,11 +39,6 @@
 |2        |Based on the cost of the competing machine in the market| Cost of the machine should not exceed 2500 |
 |3        |Based on the type of plastic used in wrapping, customers want it to be strong | It should be strong|
 
-## OBJECTIVES
-* Designing the machine which will wrap the box.
-* It should sense the colour of the box and wrap the same colour as that of the box.
-* The machine should be Safe
-* The machine should be able to wrap 2 or less than 2 boxes at a time.
 
 ## Pairwise Comparison Chart
 | **Goals** | **safety** | **Economy** | **user friendly** | **Aesthetic Looking** | **scare** |
@@ -53,16 +48,35 @@
 |**User Friendly**|0|0|*****|1|1|
 |**Aesthetic Looking**|0|0|0|*****|0|
 
+## 1.1 OBJECTIVES
+* Designing the machine which will wrap the box.
+* It should sense the colour of the box and wrap the same colour as that of the box.
+* The machine should be Safe
+* The machine should be able to wrap 2 or less than 2 boxes at a time.
+
+
 ## Problem definition version 1.1
 
 Design a plastic wrapping machine which should sense the colour of the box and wrap the same colour as that of the box. It should be safe and should be able to wrap 1 or 2 boxes simultaneously.
 
-## 1.2 Identify the constraints
-1. The size of the machine will not exceed 2 cubic feet
-2. The wrap should be 15cm wide and 150m long 
-3. The cost of the machine should not be more than 2500
-5. The size of the box should be 10 cm.cb
+## 1.2 Constraints
+* The size of the machine will not exceed 2 cubic feet
+* The wrap should be 15cm wide and 150m long 
+* The cost of the machine should not be more than 2500
+* The size of the box should be 10 cm.cb
 
 ## Problem Definition version 1.2
 
 Design a plastic wrapping machine which should sense the colour of the box and wrap the same colour as that of the box. It should be safe and should be able to wrap 1 or 2 boxes simultaneously. The size of the machine should not be more than 2 cubic feet. The size of the wrap should be 15cm wide and 150m long. The cost of the machine should not be more than 2500. The size of the box should be 10 cm.cb
+
+## 1.3 Function
+
+* The machine is operated by Bluetooth
+* Gives notification when the process is completed
+* It indicates when the plastic roll is about to end
+* The machine can be enabled for combinational packaging
+
+## Problem Definition version 1.3
+
+Design a plastic wrapping machine which should sense the colour of the box and wrap the same colour as that of the box. It should be safe and should be able to wrap 1 or 2 boxes simultaneously. The size of the machine should not be more than 2 cubic feet. The size of the wrap should be 15cm wide and 150m long. The cost of the machine should not be more than 2500. The size of the box should be 10 cm.cb. The machine can be operated with Bluetooth. It notifies when the process is completed. It indicates when the plastic roll is about to end. It can also be enabled for combinational packaging.  
+
