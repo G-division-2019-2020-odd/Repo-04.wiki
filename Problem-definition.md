@@ -45,3 +45,10 @@
 * The machine should be Safe
 * The machine should be able to wrap 2 or less than 2 boxes at a time.
 
+# Pairwise Comparison Chart
+| **Goals** | **safety** | **Economy** | **user friendly** | **Aesthetic Looking** | **scare** |
+|-----------|------------|-------------|-------------------|-----------------------|-----------|
+|**Safety**| ***** | 1 | 1 | 1 | 3 |
+|**Economy**|0|*****|1|1|2|
+|**User Friendly**|0|0|*****|0|
+|**Aesthetic Looking**|0|0|0|*****|0|
