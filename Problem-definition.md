@@ -45,10 +45,24 @@
 * The machine should be Safe
 * The machine should be able to wrap 2 or less than 2 boxes at a time.
 
-# Pairwise Comparison Chart
+## Pairwise Comparison Chart
 | **Goals** | **safety** | **Economy** | **user friendly** | **Aesthetic Looking** | **scare** |
 |-----------|------------|-------------|-------------------|-----------------------|-----------|
 |**Safety**| ***** | 1 | 1 | 1 | 3 |
 |**Economy**|0|*****|1|1|2|
 |**User Friendly**|0|0|*****|1|1|
 |**Aesthetic Looking**|0|0|0|*****|0|
+
+## Problem definition version 1.1
+
+Design a plastic wrapping machine which should sense the colour of the box and wrap the same colour as that of the box. It should be safe and should be able to wrap 1 or 2 boxes simultaneously.
+
+## 1.2 Identify the constraints
+1. The size of the machine will not exceed 2 cubic feet
+2. The wrap should be 15cm wide and 150m long 
+3. The cost of the machine should not be more than 2500
+5. The size of the box should be 10 cm.cb
+
+## Problem Definition version 1.2
+
+Design a plastic wrapping machine which should sense the colour of the box and wrap the same colour as that of the box. It should be safe and should be able to wrap 1 or 2 boxes simultaneously. The size of the machine should not be more than 2 cubic feet. The size of the wrap should be 15cm wide and 150m long. The cost of the machine should not be more than 2500. The size of the box should be 10 cm.cb
