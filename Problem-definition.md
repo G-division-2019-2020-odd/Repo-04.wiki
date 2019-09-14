@@ -38,3 +38,10 @@
 |1        |What is the heaviest load to be wrapped? | The weight of the wrap should not exceed 1.5 Kg |
 |2        |Based on the cost of the competing machine in the market| Cost of the machine should not exceed 2500 |
 |3        |Based on the type of plastic used in wrapping, customers want it to be strong | It should be strong|
+
+## OBJECTIVES
+* Designing the machine which will wrap the box.
+* It should sense the colour of the box and wrap the same colour as that of the box.
+* The machine should be Safe
+* The machine should be able to wrap 2 or less than 2 boxes at a time.
+
