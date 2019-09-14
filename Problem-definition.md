@@ -6,9 +6,9 @@
 
 * Shrishail Teli
 
-*Yamnur Bhajantri(722)
+* Yamnur Bhajantri(722)
 
-*Sumeet Koneri (742)
+* Sumeet Koneri (742)
 
 **3. Client:** Vinay Talageri
 
