@@ -77,3 +77,46 @@ The one item that most separates plastic wrap from other packaging materials is 
 |7	 |Plastic Wrap        	 | 150	             |       |
 |8	 |Foam Board 	         | 100               |       |	
 
+## Arduino UNO R3
+![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/8.jpg)
+•	Microcontroller: Microchip ATmega328P [7]
+•	Operating Voltage: 5 Volts
+•	Input Voltage: 7 to 20 Volts
+•	Digital I/O Pins: 14 (of which 6 provide PWM output)
+•	Analog Input Pins: 6
+•	DC Current per I/O Pin: 20 mA
+•	DC Current for 3.3V Pin: 50 mA
+•	Flash Memory: 32 KB of which 0.5 KB 
+•	SRAM: 2 KB                                   
+•	EEPROM: 1 KB
+•	Clock Speed: 16 MHz  
+•	Length: 68.6 mm
+•	Width: 53.4 mm
+•	Weight: 25 g
+
+## L293D 
+![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/9.jpg)
+•	Supply Voltage Range 4.5V to 36V
+•	600-mA Output current capability per driver
+•	Separate Input-logic supply
+•	It can drive small DC-geared motors, bipolar stepper motor.
+•	Pulsed Current 1.2-A Per Driver
+•	Thermal Shutdown
+•	Internal ESD Protection
+•	High-Noise-Immunity Inputs
+
+## 60/30 Rpm DC Motors
+![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/10.jpg)
+•	DC supply: 4 to 12V
+•	RPM: 60 at 12V
+•	Total length: 46mm
+•	Motor diameter: 36mm
+•	Motor length: 25mm
+•	Brush type: Precious metal
+•	Gear head diameter: 37mm
+•	Gear head length: 21mm
+
+
+
+
+
