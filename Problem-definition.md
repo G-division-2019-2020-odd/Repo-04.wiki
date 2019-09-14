@@ -4,7 +4,7 @@
 
 * Nikita Joshi(751)
 
-* Shrishail Teli
+* Shrishail Teli(721)
 
 * Yamnur Bhajantri(722)
 
@@ -30,3 +30,11 @@
 |10|Do you want the machine to wrap multi-coloured or monocoloured wrap? | Multi coloured wrap | Objective |
 |11|What type of product will be wrapped? | Box(10cm^3) | Constraint | 
 |12|How many boxes should be wrapped at a time? | 2 or less | Objective |
+
+# Wrapping machine application survey.
+
+|**Sl.no**| **Observation from survey** | **Requirements** |
+|---------|-----------------------------|------------------|
+|1        |What is the heaviest load to be wrapped? | The weight of the wrap should not exceed 1.5 Kg |
+|2        |Based on the cost of the competing machine in the market| Cost of the machine should not exceed 2500 |
+|3        |Based on the type of plastic used in wrapping, customers want it to be strong | It should be strong|
