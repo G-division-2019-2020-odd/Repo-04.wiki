@@ -1,5 +1,23 @@
 # case study
-1. Need statement: plastic wrapping machine
-2. Engineers:
-Nikita Joshi(751)
-Shrishail Teli
+**1. Need statement:** plastic wrapping machine
+**2. Engineers:**
+* Nikita Joshi(751)
+* Shrishail Teli
+*Yamnur Bhajantri(722)
+*Sumeet Koneri (742)
+**3. Client:** Vinay Talageri
+**4. Users:** Customers
+| **Sl.no** |**Question**          | **Answers**    | **Objective/Constraint/Function**   |
+|-----------|----------------------|----------------|-------------------------------------|
+|1          |What type of wrap do you want to use?|Plastic roll|Objective|
+|2|What should be the size of the machine?|2*2*2 feet|Constraint|
+|3|What should be the size of the wrap| 15 cm Width 150-meter long| Constraint|
+|4|What should be the cost of the machine?| Rs. 2500| Constraint|
+|5|How do you want the machine to be controlled? | Bluetooth | Function |
+|6|Do you want any notifications when the process is completed? | Bluetooth | Function |
+|7|Do you want the machine to indicate when the plastic roll is empty? | Yes | Function |
+|8|Do you want the machine to be enabled for combinations packaging? | Yes | Function |
+|9|What do you say about the safety of the machine | It must be safe for the user | Objective |
+|10|Do you want the machine to wrap multi-coloured or monocoloured wrap? | Multi coloured wrap | Objective |
+|11|What type of product will be wrapped? | Box(10cm^3) | Constraint | 
+|12|How many boxes should be wrapped at a time? | 2 or less | Objective |
