@@ -1,11 +1,17 @@
 # case study
 **1. Need statement:** plastic wrapping machine
 **2. Engineers:**
+
 * Nikita Joshi(751)
+
 * Shrishail Teli
+
 *Yamnur Bhajantri(722)
+
 *Sumeet Koneri (742)
+
 **3. Client:** Vinay Talageri
+
 **4. Users:** Customers
 
 | **Sl.no** |**Question**                             | **Answers**              | **Objective/Constraint/Function**   |
