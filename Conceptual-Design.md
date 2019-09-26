@@ -7,3 +7,11 @@
 # Glass Box
 ![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/WhatsApp%20Image%202019-09-25%20at%2020.23.05.jpeg)
 
+# Morphological Chart 
+
+| Sl. No | Functions             | Mean 1     | Mean 2     | Mean 3     | Mean 3     | Mean 4     |
+|--------|-----------------------|------------|------------|------------|------------|------------|
+| 1 | Controlling of machine | Bluetooth | Remote | Switch | Keyboard |
+| 2 | Indication | Buzzer | Light | Sound | LCD Display |
+| 3 | Sensors    | IR sensors | PIR motion sensors | Distance Sensors | Laser |
+| 4 | Holding the object | Rubber grip | Metallic rods | Suction Hold | Static | 
