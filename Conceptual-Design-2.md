@@ -1,11 +1,19 @@
-# Design 1
-![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/WhatsApp%20Image%202019-09-25%20at%2020.24.15.jpeg)
+# Identified and prioritized objectives:
 
-# Design 2
-![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/arduino.png)
+* Ease of use
+* Use of standard parts
+* Maintenance 
+* Safety 
+* Cost 
 
-# Design 3
-![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/nikita%20final.jpeg)
-
-# Design 4
-![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/yanoor.jpeg)
+PUGH Chart:
+| Objectives | Design 1 | Design 2 | Design 3 | Design 4 |
+|------------|----------|----------|----------|----------|
+|Ease of use| ++ | ++ | -- | - |
+|Use of standard parts| - | - | 0 | 0 |
+|Maintenance | -- | 0 | + | 0 |
+|Safety | 0 | ++ | 0 | - |
+|Cost | ++ | 0 | + | ++ | 
+|+ Score | 4 | 4 | 2 | 2 |
+|- Score | 3 | 1 | 2 | 2 |
+|Total | 1 | 3 | 0 | 0 |
