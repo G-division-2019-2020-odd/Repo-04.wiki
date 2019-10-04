@@ -21,11 +21,8 @@ PUGH Chart:
 
 |Design No. | Objective | Score Given | Justification | 
 |-----------|-----------|-------------|---------------|
-| 1 | Ease of use | ++ | Box can be easily be placed on the
-Stand.
- | 
-|  | Use of standard parts | 0 | Mechanism used is rack and pinion
-Which requires a special type of gear. | 
-|  | Maintenance | -- | Lubrication is required to ensure the proper working of the machine | 
+| 1 | Ease of use | ++ | Box can be easily be placed on the stand. | 
+|   | Use of standard parts | 0 | Mechanism used is rack and pinion which requires a special type of gear. | 
+|   | Maintenance | -- | Lubrication is required to ensure the proper working of the machine | 
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/IMG-20191003-WA0019.jpg)
