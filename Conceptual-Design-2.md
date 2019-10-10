@@ -33,4 +33,6 @@ PUGH Chart:
 |  | Maintenance | + | No specific mechanism is used and hence maintenance is easy |
 |  | Cost | + | There are no special parts used nor in the mechanism |   
 | 4 | Ease of use | l | | 
+
+
 ![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/IMG-20191003-WA0019.jpg)
