@@ -47,7 +47,7 @@ PUGH Chart:
 ![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/function%20tree1.jpg)
 
 **1.Energy interactions:-**
-The energy which is needed for the working of the machine is Electrical energy. So an electric motor converts electricity to mechanical power. The moving parts in a machine are rotating(rotating machines) or linear (linear machines).In the process of wrapping the box electrical energy is converted into mechanical energy. The rotational motion of the motors is directly converted the translational motion of the Linkage bar that is the rack and pinion method.
+The energy which is needed for the working of the machine is Electrical energy. So an electric motor converts electricity to mechanical power. The moving parts in a machine are rotating(rotating machines) or linear (linear machines).In the process of wrapping the box electrical energy is converted into mechanical energy. The rotational motion of the motors is directly converted the linear motion that is the rack and pinion method.
 
 **2.Material interactions:-**
 In the wrapping machine, we are wrapping the box. Initially, the box is not wrapped and when the machine turns on it wraps the box ensuring there is no change in the state from one subsystem to another.
