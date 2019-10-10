@@ -38,6 +38,7 @@ PUGH Chart:
 |  | Cost | ++ | The parts used here are not expensive | 
 
 # Selected Design
+##Design 2
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/arduino.png)
 
