@@ -23,7 +23,7 @@ PUGH Chart:
 | 1 | Ease of use | ++ | Box can be easily be placed on the stand. | 
 |   | Use of standard parts | 0 | Mechanism used is rack and pinion which requires a special type of gear. | 
 |   | Maintenance | -- | Lubrication is required to ensure the proper working of the machine | 
-|  | Cost | + | Parts are easily avaliable except rack and pinion mechanism | 
+|  | Cost | + | Parts are easily available except rack and pinion mechanism | 
 | 2 | Ease of use | ++ | The device is to use as it is semi-automatic|
 |   | Use of standard parts | - | Suction hold is quite difficult to buid|
 |  | Maintenance | 0  | There is no complicated mechanism used here |
@@ -32,7 +32,12 @@ PUGH Chart:
 |  | Use of standard parts | 0 | Parts used are easily available and do not require any special parts. |
 |  | Maintenance | + | No specific mechanism is used and hence maintenance is easy |
 |  | Cost | + | There are no special parts used nor in the mechanism |   
-| 4 | Ease of use | l | | 
+| 4 | Ease of use | - | The machine here is not simple to understand the working |
+|  | Use of standard parts | 0 | few parts here are easily available and some are not |
+|  | Maintenance | 0 | Lubrication is required for some parts | 
+|  | Cost | ++ | The parts used here are not expensive | 
+
+# Selected Design
 
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/function%20tree1.jpg)
