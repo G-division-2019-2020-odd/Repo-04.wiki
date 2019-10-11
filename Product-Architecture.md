@@ -1,5 +1,19 @@
 ![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/clustering.png)
 
+# Subsystem list
+1. Power Unit
+2. Sensing Unit
+3. Wrapping Unit
+
+## 1) Power Unit
+
+| **Power Unit** | **Interactions**  | **Sensing Unit** | **Wrapping Unit** | 
+|----------|----------|--------|---------|
+| | Material | Yes | No | 
+| | Energy | Yes | Yes | 
+| | Data | No | No |
+| | Spatial | No | No |
+  
 **1.Energy interactions:-**
 The energy which is needed for the working of the machine is Electrical energy. So an electric motor converts electricity to mechanical power. The moving parts in a machine are rotating(rotating machines) or linear (linear machines).In the process of wrapping the box electrical energy is converted into mechanical energy. The rotational motion of the motors is directly converted the linear motion that is the rack and pinion method.
 
