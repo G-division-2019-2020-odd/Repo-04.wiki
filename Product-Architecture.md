@@ -31,6 +31,8 @@
 | | Energy | Yes | Yes | 
 | | Data | No | Yes |
 | | Spatial | No | No |
+
+
 **1.Energy interactions:-**
 The energy which is needed for the working of the machine is Electrical energy. So an electric motor converts electricity to mechanical power. The moving parts in a machine are rotating(rotating machines) or linear (linear machines).In the process of wrapping the box electrical energy is converted into mechanical energy. The rotational motion of the motors is directly converted the linear motion that is the rack and pinion method.
 
