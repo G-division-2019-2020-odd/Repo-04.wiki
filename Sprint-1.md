@@ -7,7 +7,7 @@
 |3.|PVC Pipe| |300mm,Medium strength| |-|
 |4.|Base|Acrylic sheet|22cm*17cm*4mm|1|Drilling|
 |5.|C-Clamp|Aluminium|20cm*5cm| |Drilling|
-|6.|L-Clamp|Steel alloy|Tough|Bending|
+|6.|L-Clamp|Steel alloy|Tough| |Bending|
 |7.|DC geared motor|-|60rpm| |-|
 |8.|DC geared motor|-|30rpm| |-|
 |9.|Servo Motor|-|-| |-|
