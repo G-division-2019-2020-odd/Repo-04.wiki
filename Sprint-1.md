@@ -1,3 +1,7 @@
+# Circuit Diagram
+
+![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/Screenshot%20(60).png)
+
 # Bill Of Materials
 
 | Sl.No | Part Name | Materials With Which Part Is Made | Description Of The Part | Quantity Required| Fabrication Process|
