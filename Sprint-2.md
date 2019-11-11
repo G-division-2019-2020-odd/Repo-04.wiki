@@ -1,0 +1,12 @@
+| Sl.No | Part Name | Materials With Which Part Is Made | Description Of The Part | Quantity Required| Fabrication Process|
+|-------|-----------|-----------------------------------|-------------------------|------------------|--------------------|
+|1.|PVC Pipe| |300mm,Medium strength| |-|
+|2.|Base|Acrylic sheet|22cm * 17cm * 4mm|1|Drilling|
+|3.|Base|foam sheet|20cm * 20cm * 4mm|1|Drilling|
+|4.|C-Clamp|Aluminium|20cm*5cm|2|Drilling|
+|5.|L-Clamp|Steel alloy|Tough| |Bending|
+|6.|Bolts|Steel alloy|d=4mm,75mm| |-|
+|7.|Nuts|Steel alloy|d=4mm| |-|
+|8.|Bolts|Steel alloy|d=5mm,75mm| |-|
+|9.|Motor Clamp|Steel alloy|-| |-|
+
