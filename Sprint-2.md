@@ -16,6 +16,7 @@
 
 
 
+Bill Of Materials
 
 
 | Sl.No | Part Name | Materials With Which Part Is Made | Description Of The Part | Quantity Required| Fabrication Process|
