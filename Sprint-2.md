@@ -1,10 +1,12 @@
 # Movements
 
-
+## Base
 ![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/Screenshot%20(14).png)
 
+## Holding rods
 ![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/Screenshot%20(16).png)
 
+## Final assembly  
 ![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/Screenshot%20(15).png)
 
 
