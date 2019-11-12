@@ -15,6 +15,6 @@
 |1.|Microcontroller|Arduino MEGA|2560 R3|1|-|
 |2.|L293D Motor drive|L293D|Power supply and controlling of motor|1|-|
 |3.|LCD Display| Liquid crystal |  | 1 |-|
-|4.|DC geared motor|-|60rpm| |-|
+|4.|DC geared motor|-|300rpm| |-|
 |5.|Servo Motor|-|-| |-|
 
