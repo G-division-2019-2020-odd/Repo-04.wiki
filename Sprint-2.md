@@ -1,5 +1,10 @@
 # Movements unit
 
+## Circuit Diagram
+![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/Screenshot%20(8).png)
+
+
+
 ## Flow chart 
 ![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/flowchart3.png)
 
