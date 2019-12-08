@@ -18,5 +18,13 @@
 |4.|DC geared motor|-|300rpm| |-|
 |5.|Servo Motor|-|-| |-|
 
-## Sprint 1 Built Image
+## Built Image
 ![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/WhatsApp%20Image%202019-11-14%20at%208.32.42%20PM.jpeg)
+
+# A)Building Phase
+## a)Sub System Name:
+Wrapping unit
+## b)Fabrication Plan:
+Two acrylic sheets are cut into disks, foam boards are cut and made into a rectangular shape and acrylic sheet is again mounted on them. 
+## c)Integration aspects
+Disks are placed on the acrylic sheets, two rods are fixed on each disks.
