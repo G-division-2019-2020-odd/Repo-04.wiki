@@ -41,6 +41,13 @@
 Sensing and Indication unit
 ## Fabrication Plan:
 Distance Sensor is placed between two circular disks so that the wrapping stops if someone interrupts the process. Two push buttons are used to switch between the rolls. Another push button to start and stop the process. LCD to display and to indicate all the aspects of the machine.
-## Integration Aspects:
-Distance sensors works perfectly as well as the buttons. LCD displays if we are using wrap 1 or wrap 2. As well as it indicates to remove your hand if someone interrupts during the process.
 ## Program:
+# B)Testing Phase
+## Functionality Test Results:
+Distance sensors works perfectly as well as the buttons. LCD displays if we are using wrap 1 or wrap 2. As well as it indicates to remove your hand if someone interrupts during the process.
+## Integration Test Result:
+Both distance sensor and LCD display works perfectly along with Dc and servo motor.
+## Performance Test Result:
+Sensing and Indication units are working.
+# Built Image
+
