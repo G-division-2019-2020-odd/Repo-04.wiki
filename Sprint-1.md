@@ -29,3 +29,11 @@ Two acrylic sheets are cut into disks, foam boards are cut and made into a recta
 ## c)Integration aspects:
 A DC motor is fixed below a circular disk of wrapping unit ans servo motor is fixed below the box placing unit.
 ## d)Program:
+
+# B)Testing Phase
+## a)Functionality Test Result:
+Wrapping unit is perfectly placed.
+## b)Integration Test Result:
+Wrapping and placing unit are pefectly working with DC Motor and Servo Motor respectively.
+## c)Performance Test Result: 
+Wrapping unit holds two wraps perfectly as well as a box of 10cc fits perfectly in the placing unit.
