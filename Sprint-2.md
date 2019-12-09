@@ -50,4 +50,5 @@ Both distance sensor and LCD display works perfectly along with Dc and servo mot
 ## Performance Test Result:
 Sensing and Indication units are working.
 # Built Image
+![](https://github.com/G-division-2019-2020-odd/Repo-04/blob/master/wrapping%20machine.jpg)
 
