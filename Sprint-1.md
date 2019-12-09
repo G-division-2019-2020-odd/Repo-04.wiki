@@ -28,7 +28,6 @@ Wrapping unit
 Two acrylic sheets are cut into disks, foam boards are cut and made into a rectangular shape and acrylic sheet is again mounted on them. Disks are placed on the acrylic sheets, two rods are fixed on each disks.
 ## c)Integration aspects:
 A DC motor is fixed below a circular disk of wrapping unit ans servo motor is fixed below the box placing unit.
-## d)Program:
 
 # B)Testing Phase
 ## a)Functionality Test Result:
